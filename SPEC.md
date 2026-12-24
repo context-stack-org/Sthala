@@ -277,7 +277,7 @@ Sthala is a reference implementation. It applies the two specifications:
 
 Sthala does not define context lifecycle governance (ContextOps) or egress contracts (ContextBoundary). It implements them, at the runtime placement boundary.
 
-ContextOps and ContextBoundary are the specification layer. contextboundary-gw, Sthala and Griha are reference implementations that apply it. The composition is defined once, in [COMPOSITION.md](https://github.com/kannanokannan/context-stack/blob/main/COMPOSITION.md).
+ContextOps and ContextBoundary are the specification layer. contextboundary-gw, Sthala and Griha are reference implementations that apply it. The composition is defined once, in [COMPOSITION.md](https://github.com/context-stack-org/context-stack/blob/main/COMPOSITION.md).
 
 ---
 
@@ -315,5 +315,5 @@ See `CONTRIBUTING.md` *(planned)*.
 
 ---
 
-*Sthala is part of the [Context Stack](https://github.com/kannanokannan/context-stack).*
+*Sthala is part of the [Context Stack](https://github.com/context-stack-org/context-stack).*
 *Apache 2.0 — build on it freely.*

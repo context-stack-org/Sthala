@@ -3,7 +3,7 @@ name: Bug Report
 about: Something isn't working
 title: '[BUG] '
 labels: bug
-assignees: kannanokannan
+assignees: kannan-o-kannan
 ---
 
 ## What happened

@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Sthala Bootstrap Installer
-# Usage: curl -fsSL https://raw.githubusercontent.com/kannanokannan/sthala/main/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/context-stack-org/Sthala/main/install.sh | bash
 #        bash install.sh --profile ca-firm
 #        bash install.sh --profile distributor --tier 2
 
 set -euo pipefail
 
 STHALA_VERSION="0.1.0"
-STHALA_REPO="https://github.com/kannanokannan/sthala"
+STHALA_REPO="https://github.com/context-stack-org/Sthala"
 STHALA_PROFILE="${STHALA_PROFILE:-generic}"
 STHALA_DIR="${STHALA_DIR:-/opt/sthala}"
 STHALA_DATA="${STHALA_DATA:-/var/sthala/data}"

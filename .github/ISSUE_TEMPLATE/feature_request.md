@@ -3,7 +3,7 @@ name: Feature Request / New Recipe
 about: Suggest a new vertical recipe, model, or framework improvement
 title: '[FEAT] '
 labels: enhancement
-assignees: kannanokannan
+assignees: kannan-o-kannan
 ---
 
 ## What's the use case?

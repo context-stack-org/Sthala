@@ -6,9 +6,9 @@ This file provides complete context for AI coding agents (Claude Code, Cursor, A
 
 ## Canonical Reference
 
-Before introducing any new term: check https://github.com/kannanokannan/context-stack/blob/main/GLOSSARY.md
+Before introducing any new term: check https://github.com/context-stack-org/context-stack/blob/main/GLOSSARY.md
 
-Before making any cross-project decision: check https://github.com/kannanokannan/context-stack/blob/main/DECISIONS.md
+Before making any cross-project decision: check https://github.com/context-stack-org/context-stack/blob/main/DECISIONS.md
 
 Terminology defined in GLOSSARY.md overrides any local usage in this repo.
 
@@ -195,12 +195,12 @@ Every model entry must have: HuggingFace link, license, size (GB), min RAM, GPU 
 
 ## Related Projects
 
-- **ContextOps** — `https://github.com/kannanokannan/ContextOps` — AI context governance
-- **ContextBoundary** — `https://github.com/kannanokannan/ContextBoundary` — Egress contracts
+- **ContextOps** — `https://github.com/context-stack-org/ContextOps` — AI context governance
+- **ContextBoundary** — `https://github.com/context-stack-org/ContextBoundary` — Egress contracts
 
 ContextOps and ContextBoundary are the specification layer. contextboundary-gw, Sthala and Griha are reference implementations that apply it.
 
-The composition is defined once, in COMPOSITION.md: https://github.com/kannanokannan/context-stack/blob/main/COMPOSITION.md
+The composition is defined once, in COMPOSITION.md: https://github.com/context-stack-org/context-stack/blob/main/COMPOSITION.md
 
 Sthala is a reference implementation. It applies both specifications and consumes ContextBoundary's egress contract.
 
@@ -209,6 +209,6 @@ Sthala is a reference implementation. It applies both specifications and consume
 ## Author & Maintainer
 
 Kannan Okannan — Chennai, India
-GitHub: @kannanokannan
+GitHub: @kannan-o-kannan
 
 *This project is intentionally built for consumption by both humans and AI coding agents. AGENTS.md provides the agent-specific build contract. CLAUDE.md (this file) provides the reasoning behind decisions.*

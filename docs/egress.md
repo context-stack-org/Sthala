@@ -4,7 +4,7 @@ This document defines the three egress tiers, what is permitted at each tier,
 and how to declare and enforce the tier in a recipe.
 
 Sthala's egress model is based on **ContextBoundary** contracts:
-https://github.com/kannanokannan/ContextBoundary
+https://github.com/context-stack-org/ContextBoundary
 
 ---
 
@@ -122,4 +122,4 @@ Sthala's egress tiers map to ContextBoundary boundary contracts:
 | Tier 2 | Managed transit — anonymised, consented |
 | Tier 3 | LLM Vendor zone — explicit escalation |
 
-See: https://github.com/kannanokannan/ContextBoundary
+See: https://github.com/context-stack-org/ContextBoundary

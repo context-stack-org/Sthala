@@ -18,7 +18,7 @@ Modern AI systems let interpretation, decision-making, and execution share one t
 
 This project is part of the context-stack, which separates interpretation from authority: intelligence proposes, governance validates, execution authorizes. Intelligence can suggest anything. Authority stays deterministic.
 
-Full doctrine: https://github.com/kannanokannan/context-stack
+Full doctrine: https://github.com/context-stack-org/context-stack
 
 ---
 
@@ -51,7 +51,7 @@ Nothing crosses the approved boundary unless you explicitly approve it
 ## Quick Start
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/kannanokannan/sthala/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/context-stack-org/Sthala/main/install.sh | bash
 ```
 
 Or with a profile:
@@ -134,16 +134,16 @@ Apache 2.0 — use it, fork it, ship it, build on it.
 
 ## Author
 
-[Kannan Okannan](https://github.com/kannanokannan) — Chennai, India
+[Kannan Okannan](https://github.com/context-stack-org) — Chennai, India
 
-*Part of the [Context Stack](https://github.com/kannanokannan/context-stack).*
+*Part of the [Context Stack](https://github.com/context-stack-org/context-stack).*
 
 ---
 
 ## Part of the Stack
 
-ContextOps and ContextBoundary are the specification layer. contextboundary-gw, Sthala and Griha are reference implementations that apply it. The composition is defined once, in [COMPOSITION.md](https://github.com/kannanokannan/context-stack/blob/main/COMPOSITION.md).
+ContextOps and ContextBoundary are the specification layer. contextboundary-gw, Sthala and Griha are reference implementations that apply it. The composition is defined once, in [COMPOSITION.md](https://github.com/context-stack-org/context-stack/blob/main/COMPOSITION.md).
 
 Sthala is a reference implementation. It applies ContextOps and ContextBoundary to governed runtime placement.
 
-Canonical terminology and cross-project decisions: [context-stack](https://github.com/kannanokannan/context-stack)
+Canonical terminology and cross-project decisions: [context-stack](https://github.com/context-stack-org/context-stack)
