@@ -255,3 +255,7 @@ When adding a new service to docker-compose:
 2. MUST have a `/health` or `/healthz` endpoint
 3. MUST read config from environment variables (not hardcoded)
 4. MUST be optional (profile-driven, not always-on)
+
+## Setup and checks
+
+Install PyYAML and run `python scripts/verify_structure.py` to check the repository structure without starting any services.
