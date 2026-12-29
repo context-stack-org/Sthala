@@ -1,5 +1,7 @@
 # Sthala
 
+Current status: v0.1 Alpha reference implementation, with no tagged release. Official home: https://github.com/context-stack-org. Latest versions of all parts: https://context-stack.org/llms.txt
+
 **Your AI's place.**
 
 Most AI deployments let LLMs touch everything — computation, decisions, execution. That's the failure mode. Sthala is built on one hard constraint: LLMs narrate, code executes. Always. Enforced at build time.
